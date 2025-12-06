@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microservices Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex flex-col items-center justify-center">
+    <div class="max-w-4xl w-full p-8 text-center">
+        <h1 class="text-4xl font-bold mb-2 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Microservices Project</h1>
+        <p class="text-gray-400 mb-12">Central command for your local microservices.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Auth Service -->
+            <a href="http://localhost:8000/docs" target="_blank" class="group block p-6 bg-gray-800 rounded-xl border border-gray-700 hover:border-blue-500 transition-all hover:shadow-[0_0_20px_rgba(59,130,246,0.5)]">
+                <div class="text-3xl mb-4">🔐</div>
+                <h2 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">Auth Service</h2>
+                <p class="text-gray-400 text-sm">User registration and login.</p>
+                <div class="mt-4 inline-block px-3 py-1 bg-gray-700 rounded-full text-xs text-green-400">Port 8000</div>
+            </a>
+
+            <!-- Product Service -->
+            <a href="http://localhost:8001/docs" target="_blank" class="group block p-6 bg-gray-800 rounded-xl border border-gray-700 hover:border-purple-500 transition-all hover:shadow-[0_0_20px_rgba(168,85,247,0.5)]">
+                <div class="text-3xl mb-4">📦</div>
+                <h2 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">Product Service</h2>
+                <p class="text-gray-400 text-sm">Manage inventory and items.</p>
+                <div class="mt-4 inline-block px-3 py-1 bg-gray-700 rounded-full text-xs text-green-400">Port 8001</div>
+            </a>
+
+            <!-- Order Service -->
+            <a href="http://localhost:8002/docs" target="_blank" class="group block p-6 bg-gray-800 rounded-xl border border-gray-700 hover:border-pink-500 transition-all hover:shadow-[0_0_20px_rgba(236,72,153,0.5)]">
+                <div class="text-3xl mb-4">🛒</div>
+                <h2 class="text-xl font-bold mb-2 group-hover:text-pink-400 transition-colors">Order Service</h2>
+                <p class="text-gray-400 text-sm">Place and view orders.</p>
+                <div class="mt-4 inline-block px-3 py-1 bg-gray-700 rounded-full text-xs text-green-400">Port 8002</div>
+            </a>
+        </div>
+
+        <div class="mt-12 text-gray-500 text-sm">
+            <p>Click a card to open Swagger UI.</p>
+        </div>
+    </div>
+</body>
+</html>
